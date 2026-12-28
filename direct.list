@@ -1,0 +1,4 @@
+# Direct rule set — domains that fell through to FINAL and were classified as direct.
+# Referenced from Surge [Rule] above FINAL with policy DIRECT.
+# One rule per line. Managed by Muse; every entry approved by the owner.
+DOMAIN-SUFFIX,placeholder.invalid
