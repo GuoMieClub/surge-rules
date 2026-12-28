@@ -1,4 +1,6 @@
 # Proxy rule set — domains that fell through to FINAL and were classified as proxy.
 # Referenced from Surge [Rule] above FINAL with policy 主切换.
 # One rule per line. Managed by Muse; every entry approved by the owner.
-DOMAIN-SUFFIX,placeholder.invalid
+DOMAIN-SUFFIX,avatars.githubusercontent.com
+DOMAIN-SUFFIX,api.github.com
+DOMAIN-SUFFIX,openrouter.ai
