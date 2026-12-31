@@ -21,3 +21,26 @@ DOMAIN-SUFFIX,prometronome.com
 DOMAIN-SUFFIX,intel.com
 DOMAIN-SUFFIX,cdn-apple.com
 DOMAIN-SUFFIX,appsflyersdk.com
+# Approved 2026-12-31 (43-rule batch: 2026-12-30 undelivered + 2026-12-31)
+DOMAIN-SUFFIX,ffbbbdc6d3c353211fe2ba39c9f744cd.com
+DOMAIN-SUFFIX,byapps.net
+DOMAIN-SUFFIX,codex666ai.com
+DOMAIN-SUFFIX,bybit.biz
+DOMAIN-SUFFIX,ollama.com
+DOMAIN-SUFFIX,ntp.org
+DOMAIN-SUFFIX,cloud.microsoft
+DOMAIN-SUFFIX,wnq.top
+DOMAIN-SUFFIX,pypi.org
+DOMAIN-SUFFIX,rwth-aachen.de
+DOMAIN-SUFFIX,alpinelinux.org
+DOMAIN-SUFFIX,usaddressgen.com
+DOMAIN-SUFFIX,darkreader.org
+DOMAIN-SUFFIX,sentry.io
+DOMAIN-SUFFIX,logitechg.com
+DOMAIN-SUFFIX,apple-cloudkit.com
+DOMAIN-SUFFIX,staticstack.net
+DOMAIN-SUFFIX,bycsi.com
+DOMAIN-SUFFIX,liangyixiao.top
+DOMAIN-SUFFIX,windows.net
+DOMAIN-SUFFIX,windowsupdate.com
+DOMAIN-SUFFIX,frankfurter.dev
