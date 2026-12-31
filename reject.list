@@ -9,3 +9,6 @@ DOMAIN,dldir1.qq.com
 DOMAIN,dldir2.qq.com
 DOMAIN,dldir3.qq.com
 DOMAIN,dldir1v6.qq.com
+# Meta QUIC by domain (IP rules miss domain-form QUIC; instant TCP fallback for Muse app)
+AND,((DOMAIN-SUFFIX,facebook.com),(PROTOCOL,UDP))
+AND,((DOMAIN-SUFFIX,meta.ai),(PROTOCOL,UDP))
