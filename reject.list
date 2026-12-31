@@ -1,0 +1,11 @@
+# REJECT rules for profile 1225 (referenced at top of [Rule])
+# Meta QUIC: explicit reject so apps fall back to TCP immediately
+AND,((IP-CIDR,31.13.64.0/18,no-resolve),(PROTOCOL,UDP))
+AND,((IP-CIDR,69.171.224.0/19,no-resolve),(PROTOCOL,UDP))
+AND,((IP-CIDR,157.240.0.0/16,no-resolve),(PROTOCOL,UDP))
+AND,((IP-CIDR6,2a03:2880::/32,no-resolve),(PROTOCOL,UDP))
+# Block Tencent software auto-update (Mac WeChat / Windows QQ)
+DOMAIN,dldir1.qq.com
+DOMAIN,dldir2.qq.com
+DOMAIN,dldir3.qq.com
+DOMAIN,dldir1v6.qq.com
